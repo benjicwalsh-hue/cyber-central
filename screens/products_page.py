@@ -23,7 +23,13 @@ def load_assets():
 
 
 def draw():
+
+    #drawing the header
+    header_height = 75
+    logo_height = header_height * .90
+    logo_width = logo_height * 0.82
     py5.background(245, 245, 245)
     py5.fill(15, 35, 75)
-    py5.rect(0, 0, py5.display_width, 60)
-    py5.image(logo, py5.width / 10, 90, 50, 50)
+    py5.rect(0, 0, py5.display_width, header_height)
+    py5.image(logo, logo_width / 2, (header_height - logo_height) / 2, logo_width, logo_height)
+
