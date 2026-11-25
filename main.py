@@ -16,12 +16,11 @@ import py5
 from screens import products_page
 
 def setup():
-    py5.size(500, 500)
+    py5.size(py5.display_width, py5.display_height)
+    py5.window_title("Cyber Central")
+    products_page.load_assets()
 
 def draw():
-    py5.background(20, 24, 40)
-    py5.fill(255)
-    py5.rect(250, 250, 30, 50)
     products_page.draw()
 
 py5.run_sketch()

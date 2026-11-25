@@ -12,11 +12,18 @@ Authors:
 """
 #===== IMPORTS =====
 import py5
+from pathlib import Path
 
+IMAGES = Path(__file__).parent.parent / "images"
+logo = None
 
-
+def load_assets():
+    global logo
+    logo = py5.load_image(str(IMAGES / "logo.png"))
 
 
 def draw():
-    py5.fill(0, 0, 0)
-    py5.circle(200, 200, 50)
+    py5.background(245, 245, 245)
+    py5.fill(15, 35, 75)
+    py5.rect(0, 0, py5.display_width, 60)
+    py5.image(logo, py5.width / 10, 90, 50, 50)
